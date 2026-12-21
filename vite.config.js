@@ -8,7 +8,6 @@ export default defineConfig({
     allowedHosts: ['.trycloudflare.com'],
   },
   ssgOptions: {
-    script: 'async',
     formatting: 'minify',
   },
 })
